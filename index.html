@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2e7d32">
+  <title>Mis Finanzas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior"><h1>Mis Finanzas</h1></header>
+
+  <main id="contenido"></main>
+
+  <button id="fab" class="fab" aria-label="Agregar movimiento">+</button>
+
+  <nav class="navegacion">
+    <button data-pestana="inicio"><span class="icono">🏠</span>Inicio</button>
+    <button data-pestana="resumen"><span class="icono">📊</span>Resumen</button>
+    <button data-pestana="personas"><span class="icono">👥</span>Personas</button>
+  </nav>
+
+  <section id="editor" class="editor" hidden></section>
+
+  <input type="file" id="archivo-respaldo" accept="application/json,.json" hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>
